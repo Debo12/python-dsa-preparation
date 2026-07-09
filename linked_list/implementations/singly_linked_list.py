@@ -123,6 +123,19 @@ class LinkedList:
         temp.next = None
         self.length -= 1
         return temp
+    
+    def reverse(self):
+        temp = self.head
+        self.head = self.tail
+        self.tail = temp
+        next_node = temp.next
+        prev_node = None
+        for _ in range(self.length):
+            next_node = temp.next
+            temp.next = prev_node
+            prev_node = temp
+            temp = next_node  
+
 
 ll = LinkedList(1)
 ll.append(2)
