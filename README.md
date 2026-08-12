@@ -1,6 +1,40 @@
 # python-dsa-preparation
 From fundamentals to interview preparation: Data Structures, Algorithms, coding patterns, and problem solutions implemented in Python.
 
+## Repository structure
+
+```
+hashmap/
+├── hashmap.py             # Custom hash map using separate chaining
+└── item_in_common.py      # HT interview question: find a common list item
+```
+
+## Practice roadmap
+
+Work through each topic in this order:
+
+1. Implement the data structure and understand its operations.
+2. Solve a focused interview question in this repository.
+3. Solve the related LeetCode problem and record the link, approach, and complexity here.
+
+### Current exercise: HT — Item In Common
+
+[`hashmap/item_in_common.py`](hashmap/item_in_common.py) checks whether two lists share an item using a dictionary.
+
+- Time complexity: `O(n + m)` for lists of lengths `n` and `m`.
+- Space complexity: `O(n)`.
+- Key idea: store all items from the first list, then look up every item from the second list.
+
+Run it with:
+
+```powershell
+python hashmap/item_in_common.py
+```
+
+### Suggested LeetCode follow-up
+
+Solve [LeetCode 217 — Contains Duplicate](https://leetcode.com/problems/contains-duplicate/). It uses the same hash-based membership idea and is a natural next step before **Two Sum**.
+
 ## Hash Map notes
 
 ### What is a hash table?
